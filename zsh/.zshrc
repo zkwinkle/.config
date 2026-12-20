@@ -43,7 +43,7 @@ alias quartus="sudo killall -9 jtagd; sudo jtagd;LD_PRELOAD=/lib64/libfreetype.s
 
 # Aliases
 alias cls='clear'
-alias i3lock='[ 1 -eq $(xrandr --listactivemonitors | head -1 | tail --bytes=2) ] && i3lock -i ${ZDOTDIR}/i3lock.png || i3lock-multimonitor -i ${ZDOTDIR}/i3lock.png' # lock using i3lock-multimonitor if multiple monitors connected
+alias i3lock='i3lock-multimonitor -i ${ZDOTDIR}/i3lock.png' # i3lock-multimonitor fits the image to each screen (works with 1 monitor too)
 alias dragon='dragon-drop'
 alias ll='ls -lht' # ls with extra info ordered by time modified
 alias git-tree='git ls-tree -r --name-only HEAD | tree --fromfile'
